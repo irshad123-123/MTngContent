@@ -1,0 +1,24 @@
+<div class="col-md-4">
+    <div class="card">
+        <div class="card-header">
+            <h2>Title</h2>
+        </div>
+        <div class="card-body">
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magni possimus ipsa quis cumque est temporibus.
+                Eum
+                deleniti quibusdam dolorem, perferendis commodi repellat facere amet reiciendis officia cumque quas?
+                Mollitia, sint.</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between">
+            <button class="btn btn-outline-primary">Edit</button>
+            <button
+            (click)="onRemove()"
+            class="btn btn-outline-danger">Remove</button>
+        </div>
+    </div>
+</div>
+<app-child1
+(onRemove)="onRemoveModal($event)"
+(onHide)="onHideModal($event)"
+[show] = 'defaultShow'
+></app-child1>
